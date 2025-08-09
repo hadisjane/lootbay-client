@@ -1,0 +1,85 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+    background: rgba(26, 26, 46, 0.8);
+    border-bottom: 1px solid rgba(123, 97, 255, 0.2);
+    gap: 20px;
+}
+
+.header > * {
+    flex: 0 0 auto;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(123, 97, 255, 0.8);
+    transition: color 0.3s;
+}
+
+.logo:hover {
+    color: #F2C94C;
+}
+
+.navLinks a,
+.navLinks button {
+    transition: color 0.3s, transform 0.2s;
+}
+
+.navLinks a:hover,
+.navLinks button:hover {
+    transform: translateY(-2px);
+    color: #F2C94C;
+}
+
+.balance {
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    background-color: rgba(0,0,0,0.3);
+    border: 1px solid rgba(123, 97, 255, 0.3);
+}
+
+.cartIcon {
+    font-size: 26px !important;
+    color: #fff !important;
+}
+
+.adminButton {
+    border-color: #F2C94C;
+    color: #F2C94C;
+}
+.adminButton:hover {
+    border-color: #fff !important;
+    color: #fff !important;
+    background-color: #F2C94C !important;
+}
+
+.logoWrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.logoGif {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
